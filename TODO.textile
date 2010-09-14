@@ -1,4 +1,5 @@
 * Add Prawn support (in progress).
 * Allow Ruport::Table columns to have the same name. Use case: "%" columns in financial reports.
 * Ability to define a custom order to grouped reports.
+* Add spreedsheet output support with writeexcel gem
 * Migrate the formatting system to something more lightweight, something like "http://github.com/sandal/fatty":http://github.com/sandal/fatty
