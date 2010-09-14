@@ -1,0 +1,2 @@
+* Add Prawn support (in progress).
+* Allow Ruport::Table columns to have the same name. Use case: "%" columns in financial reports.
