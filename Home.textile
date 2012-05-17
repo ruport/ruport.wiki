@@ -1,9 +1,4 @@
 Welcome to the ruport wiki!
 
-
-h2. PDF Tips
-
-To customise the look of the table in your pdf you can do the following:
-render_table(data, :formatter => pdf_writer, :table_format => { :show_headings => false})
-
-The available options are anything from pdf_writers simpletable method.
+ * "Quick Start Tutorial":quick-start-tutorial
+ * "PDF tips":pdf-tips
