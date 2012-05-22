@@ -2,3 +2,4 @@ Welcome to the ruport wiki!
 
  * "Quick Start Tutorial":wiki/quick-start-tutorial
  * "PDF tips":wiki/pdf-tips
+ * "Hamlbased templates":wiki/Haml based templates
