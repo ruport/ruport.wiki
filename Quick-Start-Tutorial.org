@@ -84,7 +84,7 @@ Ruport puts variables into a options variable
 EG: If you want to get all hours for one user then you could do this
 
 From Rails controller
-: @report = TimeReport.render_html(:user = current_user)
+: @report = TimeReport.render_html(:user => current_user)
 
 Within the Ruport::Controller
 :   class Html < Ruport::Formatter
