@@ -6,20 +6,20 @@ IN DEVELOPMENT - There are some examples of Prawn pdf in the ruport examples dir
 
 The current work around I've been using is 'wicked_pdf', which simple converts your html formatted report to a pdf.
 
-#+BEGIN_EXAMPLE
+```ruby
 class ReportsController < ApplicationController
   def my_report
     @report = CarReport.render_html()
     
     respond_to do |format|
-     format.html
-     format.pdf do
-       render :pdf => "Cars.pdf", :template => "reports/cars.html.haml"
+      format.html
+      format.pdf do
+        render :pdf => "Cars.pdf", :template => "reports/cars.html.haml"
       end
     end
   end
 end
-#+END_EXAMPLE
+```
 
 
 ** PDF Tips
