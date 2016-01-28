@@ -25,7 +25,7 @@ end
 ** PDF Tips
 
 To customise the look of the table in your pdf you can do the following:
-#+BEGIN_EXAMPLE
+```ruby
 render_table(data, :formatter => pdf_writer, :table_format => { :show_headings => false})
-#+END_EXAMPLE
+```
 The available options are anything from pdf_writers simpletable method.
