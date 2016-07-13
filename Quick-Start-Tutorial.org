@@ -91,7 +91,7 @@ end
 
 Now in the `app/views/reports/time.html.haml`
 
-```ruby
+```haml
 = @report.html_safe
 ```
 
