@@ -73,10 +73,11 @@ $ rails generate controller reports
 ```
 
 Add the following to `config/routes.rb`
+
 ```ruby
 # Reports
 match '/reports/time' => "reports#time"
-```ruby
+```
 
 Add the following to `reports_controller.rb`
 
